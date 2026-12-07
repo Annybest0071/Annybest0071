@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Aanu, software developer">
+  <rect width="1200" height="340" fill="#f6f3ec"/>
+  <circle cx="118" cy="170" r="62" fill="#1f7a45"/>
+  <text x="118" y="190" text-anchor="middle" fill="#ffffff" font-family="Georgia, 'Times New Roman', serif" font-size="68">A</text>
+  <text x="214" y="128" fill="#1f7a45" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="2.5">SOFTWARE DEVELOPER</text>
+  <text x="214" y="196" fill="#1c1c1c" font-family="Georgia, 'Times New Roman', serif" font-size="78">Aanu</text>
+  <text x="214" y="242" fill="#5c584f" font-family="Arial, Helvetica, sans-serif" font-size="22">Websites, web apps, mobile apps, and the systems a business runs on.</text>
+  <text x="214" y="280" fill="#1f7a45" font-family="Arial, Helvetica, sans-serif" font-size="16">Osogbo, Nigeria</text>
+</svg>

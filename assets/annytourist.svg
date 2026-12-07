@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="182" viewBox="0 0 640 182" role="img" aria-label="AnnyTourist. A travel marketplace. Destinations, bookings, accounts, and vendor tools.">
+  <rect x="1" y="1" width="638" height="180" rx="18" fill="#fffcf8" stroke="#e4dfd4"/>
+  <rect x="32" y="36" width="36" height="6" rx="3" fill="#1f7a45"/>
+  <rect x="530" y="26" width="78" height="28" rx="14" fill="#e5f3ea"/>
+  <text x="569" y="45" text-anchor="middle" fill="#1f7a45" font-family="Arial, Helvetica, sans-serif" font-size="13">Live</text>
+  <text x="32" y="86" fill="#1c1c1c" font-family="Georgia, 'Times New Roman', serif" font-size="32">AnnyTourist</text>
+  <text x="32" y="118" fill="#1c1c1c" font-family="Arial, Helvetica, sans-serif" font-size="18">A travel marketplace.</text>
+  <text x="32" y="150" fill="#1c1c1c" font-family="Arial, Helvetica, sans-serif" font-size="16">Destinations, bookings, accounts, and vendor tools.</text>
+</svg>
